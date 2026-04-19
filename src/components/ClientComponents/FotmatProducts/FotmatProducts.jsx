@@ -199,6 +199,7 @@ export default function FotmatProducts() {
     };
 
     return (
+        <>
         <section className={styles.spaceContainer}>
             {displayItems.map((brand, index) => (
                 <FloatingItem
@@ -208,6 +209,7 @@ export default function FotmatProducts() {
                     onClick={handleBrandClick}
                 />
             ))}
+        </section>
 
             {/* Modal */}
             <AnimatePresence>
@@ -326,6 +328,6 @@ export default function FotmatProducts() {
                     </motion.div>
                 )}
             </AnimatePresence>
-        </section>
+        </>
     );
 }
