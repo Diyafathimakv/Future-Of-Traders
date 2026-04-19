@@ -6,25 +6,29 @@ import { motion, AnimatePresence, useScroll, useTransform } from "framer-motion"
 import styles from "./BrandsSection.module.css";
 import Link from "next/link";
 
+import asmakLogo from "../../../../../public/Asmak new logo bg.png";
+import fotmatLogo from "../../../../../public/fotmatt.png";
+import standbyLogo from "../../../../../public/Standby Hub logo bg.png";
+
 // Brand Data
 const brands = [
     {
         id: "dining",
         name: "Asmak",
-        src: "/Asmak new logo bg.png",
+        src: asmakLogo,
         // scale removed, handled in CSS
         brief: "Experience the finest seafood delicacies sourced from pristine waters. A culinary journey of flavor and tradition."
     },
     {
         id: "auto",
         name: "FOTMAT",
-        src: "/Fotmatt.png",
+        src: fotmatLogo,
         brief: "Premium automotive accessories designed for durability and style. Elevate your drive with precision-crafted carmats."
     },
     {
         id: "parts",
         name: "Standby Hub",
-        src: "/Standby Hub logo bg.png",
+        src: standbyLogo,
         brief: "Your trusted source for high-quality spare parts and accessories. Reliability meets innovation at Standby Hub."
     }
 ];
@@ -92,6 +96,7 @@ const BrandsSection = () => {
                                         src={brand.src}
                                         alt={brand.name}
                                         fill
+                                        placeholder="blur"
                                         className={brand.id === 'dining' ? styles.largeLogo : ''}
                                         style={{
                                             objectFit: 'contain'

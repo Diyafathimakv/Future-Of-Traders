@@ -17,14 +17,52 @@ export default function SplashScreen({ onFinish }) {
             return;
         }
 
-        // Timer to hide splash
+        // Heavy images to preload
+        const heavyImages = [
+            "/Asmak new logo bg.png",
+            "/fotmatt.png",
+            "/Standby Hub logo bg.png",
+            "/bg_dark_fusion_trinity.png",
+            "/pixabay_oldtimer.jpg",
+            "/Founder.jpg"
+        ];
+
+        let imagesLoaded = 0;
+        let isTimerDone = false;
+
+        const checkFinish = () => {
+            // Unmount when 5.5s timer finishes AND all images are loaded
+            if (imagesLoaded === heavyImages.length && isTimerDone) {
+                setIsVisible(false);
+                setHasSeenSplash(true);
+                if (onFinish) onFinish();
+            }
+        };
+
         const timer = setTimeout(() => {
-            setIsVisible(false);
-            setHasSeenSplash(true); // Mark as seen in module state
-            if (onFinish) onFinish();
+            isTimerDone = true;
+            checkFinish();
         }, 5500);
 
-        return () => clearTimeout(timer);
+        // Preload images
+        heavyImages.forEach((src) => {
+            const img = new window.Image();
+            img.src = src;
+            img.onload = () => { imagesLoaded++; checkFinish(); };
+            img.onerror = () => { imagesLoaded++; checkFinish(); }; // Count errors to avoid infinite hang
+        });
+
+        const failsafe = setTimeout(() => {
+            // Hard limit of 10s so user is never frozen permanently
+            setIsVisible(false);
+            setHasSeenSplash(true);
+            if (onFinish) onFinish();
+        }, 10000);
+
+        return () => {
+            clearTimeout(timer);
+            clearTimeout(failsafe);
+        };
     }, [onFinish, isVisible]);
 
     return (

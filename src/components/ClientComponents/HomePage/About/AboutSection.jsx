@@ -4,6 +4,7 @@ import React from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
 import styles from "./AboutSection.module.css";
+import { useRouter } from "next/navigation";
 
 const images = [
     "/bg_dark_fusion_trinity.png",
@@ -12,6 +13,7 @@ const images = [
 ];
 
 const AboutSection = () => {
+    const router = useRouter();
     return (
         <section className={styles.aboutSection}>
             <div className={styles.container}>
@@ -72,7 +74,7 @@ const AboutSection = () => {
                         </motion.p>
                     </div>
 
-                    <button className={styles.moreBtn}>
+                    <button className={styles.moreBtn} onClick={() => router.push('/about')}>
                         More About Us
                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style={{ marginLeft: '8px' }}>
                             <path d="M7 17L17 7M17 7H7M17 7V17" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />

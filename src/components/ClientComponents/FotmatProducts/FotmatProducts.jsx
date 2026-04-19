@@ -16,19 +16,19 @@ const carBrands = [
         models: [
             {
                 name: "Camry",
-                images: ["/camry 1.png", "/camry 2.png"],
+                images: ["/Toyota Camry.png", "/camry 1.png", "/camry 2.png"],
                 qualities: ["TPE Material", "Water Resistant", "Heat Resistant"],
                 colors: ["Beige", "Black"]
             },
             {
                 name: "Yaris Sedan",
-                images: ["/yaris 1.png", "/yaris 2.png"],
+                images: ["/Toyota Yaris.png", "/yaris 1.png", "/yaris 2.png"],
                 qualities: ["Custom Fit", "Easy Clean", "Durable"],
                 colors: ["Black", "Grey"]
             },
             {
                 name: "Land Cruiser",
-                images: ["/land cruiser 1.png", "/land cruiser 2.png", "/land cruiser 3.png"],
+                images: ["/Toyota Land Cruiser.png", "/land cruiser 1.png", "/land cruiser 2.png", "/land cruiser 3.png"],
                 qualities: ["Heavy Duty", "All-Weather", "Premium Finish"],
                 colors: ["Beige", "Black", "Coffee"]
             }
@@ -42,7 +42,7 @@ const carBrands = [
         models: [
             {
                 name: "Taurus",
-                images: ["/taurus 1.png", "/taurus 2.png"],
+                images: ["/Ford Taurus.png", "/taurus 1.png", "/taurus 2.png"],
                 qualities: ["TPE Material", "Anti-Slip", "Odorless"],
                 colors: ["Black"]
             }
@@ -56,13 +56,13 @@ const carBrands = [
         models: [
             {
                 name: "Accent",
-                images: ["/Accent 1.png", "/Accent 2.png"],
+                images: ["/Hyundai Accent.png", "/Accent 1.png", "/Accent 2.png"],
                 qualities: ["Perfect Fit", "Waterproof", "Flexible"],
                 colors: ["Beige", "Black"]
             },
             {
                 name: "Elantra",
-                images: ["/elantra 1.png", "/elantra 2.png"],
+                images: ["/Hyundai Elantra.png", "/elantra 1.png", "/elantra 2.png"],
                 qualities: ["Stylish", "Protective", "Long-lasting"],
                 colors: ["Black"]
             }
@@ -76,7 +76,7 @@ const carBrands = [
         models: [
             {
                 name: "Patrol",
-                images: ["/patrol 1.png", "/patrol 2.png"],
+                images: ["/Nissan Patrol.png", "/patrol 1.png", "/patrol 2.png"],
                 qualities: ["Rugged", "Easy Maintenance", "Eco-Friendly"],
                 colors: ["Beige", "Black"]
             }
@@ -87,7 +87,14 @@ const carBrands = [
         title: "Kia",
         logo: "/kiaa.png",
         desc: "Movement that inspires.",
-        models: [] // No specific models provided yet
+        models: [
+            {
+                name: "Pegas",
+                images: ["/Kia Pegas.png", "/pegas 1.png", "/pegas 2.png"],
+                qualities: ["Rugged", "Easy Maintenance", "Eco-Friendly"],
+                colors: ["Beige", "Black"]
+            }
+        ] // No specific models provided yet
     },
 ];
 

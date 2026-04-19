@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { FadeIn, HoverScale } from "../components/MotionWrapper";
 import Background from "../../components/ClientComponents/HomePage/BackGround/Background";
+import styles from "./about.module.css";
 
 export default function AboutPage() {
     return (
@@ -11,21 +12,9 @@ export default function AboutPage() {
 
             <main className="container" style={{ position: "relative", zIndex: 10, padding: "8rem 2rem 4rem", fontFamily: "'Montserrat', sans-serif" }}>
                 <FadeIn>
-                    <HoverScale scale={1.05}>
-                        <Link href="/" style={{
-                            display: "inline-block",
-                            marginBottom: "2rem",
-                            padding: "0.8rem 1.5rem",
-                            border: "1px solid #D94D4D",
-                            borderRadius: "4px",
-                            color: "#fff",
-                            textDecoration: "none",
-                            fontWeight: "500",
-                            letterSpacing: "0.5px"
-                        }}>
-                            ← Back to Home
-                        </Link>
-                    </HoverScale>
+                    <Link href="/" className={styles.backBtn}>
+                        ← Back to Home
+                    </Link>
                 </FadeIn>
 
                 <FadeIn delay={0.2}>
@@ -36,7 +25,7 @@ export default function AboutPage() {
                         fontFamily: "'Playfair Display', serif",
                         fontWeight: "700"
                     }}>
-                        FOT Groups
+                        FOT Group
                     </h1>
                     <p style={{
                         fontSize: "1.5rem",

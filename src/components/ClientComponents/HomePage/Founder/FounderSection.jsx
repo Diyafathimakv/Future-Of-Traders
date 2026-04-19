@@ -4,6 +4,7 @@ import React from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
 import styles from "./FounderSection.module.css";
+import founderImage from "../../../../../public/The Founderrr.jpg";
 
 // Animation Variants
 const containerVariants = {
@@ -40,11 +41,12 @@ const FounderSection = () => {
                 >
                     {/* Placeholder Image - Replace when user provides real one */}
                     <Image
-                        src="/The founderr.jpg"
+                        src={founderImage}
                         // Temporarily reuse an existing classy image or generic placeholder
                         alt="Shefi Kappungal"
                         width={800}
                         height={1000}
+                        placeholder="blur"
                         style={{ width: "100%", height: "auto", display: "block" }}
                     />
                     {/* Gradient Overlay for text readability if needed, or style */}
